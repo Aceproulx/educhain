@@ -83,7 +83,7 @@ export default function Home() {
         {/* Tabs Section */}
         <div className="bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-800 p-6">
           <Tabs defaultValue="verify" className="w-full">
-            <TabsList className="grid w-full grid-cols-3">
+            <TabsList className="grid w-full grid-cols-4">
               <TabsTrigger value="verify" className="gap-2">
                 <CheckCircle className="h-4 w-4" />
                 <span className="hidden sm:inline">Verify</span>
@@ -95,6 +95,10 @@ export default function Home() {
               <TabsTrigger value="issue" className="gap-2">
                 <Award className="h-4 w-4" />
                 <span className="hidden sm:inline">Issue</span>
+              </TabsTrigger>
+              <TabsTrigger value="debug" className="gap-2">
+                <Bug className="h-4 w-4" />
+                <span className="hidden sm:inline">Debug</span>
               </TabsTrigger>
             </TabsList>
 
@@ -108,6 +112,10 @@ export default function Home() {
 
             <TabsContent value="issue" className="mt-6">
               <IssueCertificate />
+            </TabsContent>
+
+            <TabsContent value="debug" className="mt-6">
+              <DebugPanel />
             </TabsContent>
           </Tabs>
         </div>
